@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-08T14:28:56.360490+00:00",
-  "routing_commit": "c1184bfe5d216bf4ac596aa50fbdb3977392e969",
+  "built_at": "2026-12-09T16:48:00.656681+00:00",
+  "routing_commit": "a6118d282c30ac1b9fcc03b04f51d1b951701341",
   "mobile_commit": "fad3653ebd4b212643774a4d10af3eb33838e4ff",
   "database_commits": {
     "hydraponique/roscomvpn-geosite@202612050717": "df5df531cbba67ffbec1dece5e701a988e4058b7",
-    "hydraponique/roscomvpn-geoip@202612081416": "4d1d59f78ff14d3e8d098e136fafb30a65ae8d44"
+    "hydraponique/roscomvpn-geoip@202612091629": "ca7e1f91d6903d20f1c6a8f55ec380728c51cc25"
   },
   "rule_sets": {
     "roscom-default-block-sites": {
@@ -20,7 +20,7 @@
       "domain_suffix": 1018
     },
     "roscom-default-direct-ip": {
-      "ip_cidr": 36730
+      "ip_cidr": 36774
     },
     "roscom-whitelist-block-sites": {
       "domain_suffix": 809
@@ -48,10 +48,10 @@
   ],
   "shadowrocket": {
     "commits": {
-      "misha-tgshv/shadowrocket-configuration-file": "39f9a10300e74bd56dacfdea38aa4d755377bd45",
+      "misha-tgshv/shadowrocket-configuration-file": "c0115b6925ef943146406d330eb6299050d83bcc",
       "blackmatrix7/ios_rule_script": "0b6897dc17e0c513d25449c935a9694818e32f0c",
       "Loyalsoldier/geoip": "f056ef9baa0cfd2709f941d1eeabb72a136ca9a3",
-      "hydraponique/roscomvpn-geoip": "ca7e1f91d6903d20f1c6a8f55ec380728c51cc25",
+      "hydraponique/roscomvpn-geoip": "aeee05f8751c6972bd80980d715b631a5f608bb6",
       "hxehex/russia-mobile-internet-whitelist": "fad3653ebd4b212643774a4d10af3eb33838e4ff"
     },
     "profiles": {
@@ -107,7 +107,7 @@
         "source_entries": 211,
         "resolve": false,
         "counts": {
-          "ip_cidr": 201
+          "ip_cidr": 167
         }
       },
       "sr-blackmatrix-telegram": {
@@ -223,28 +223,28 @@
   "compiler": "sing-box version 1.12.12",
   "sources": {
     "https://api.github.com/repos/hydraponique/roscomvpn-routing/commits/HEAD": {
-      "sha256": "6c9cffe1abe4a25d565e1e95e4e178bafc2d5be54c29a431061244238fe2942c",
+      "sha256": "5e89050298ffdec20e83a9e80f6a0bbb10e7084d4fd2a9af22dc57f01b485809",
       "bytes": 29801
     },
     "https://api.github.com/repos/hxehex/russia-mobile-internet-whitelist/commits/HEAD": {
       "sha256": "7dcef4555439f839b43639f3adc7f60952c75945244a04c1c059e2bc7faaf716",
       "bytes": 7346
     },
-    "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/c1184bfe5d216bf4ac596aa50fbdb3977392e969/HAPP/DEFAULT.JSON": {
-      "sha256": "3f084b3fa3680dab0d49ca103c3bd7264cf5154f91dbbda22fcc52670013469d",
+    "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/a6118d282c30ac1b9fcc03b04f51d1b951701341/HAPP/DEFAULT.JSON": {
+      "sha256": "b83752875c7a610a15efefc607d9ae4fac880de37f7aea1e89b957b82f3a3a78",
       "bytes": 1439
     },
-    "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/c1184bfe5d216bf4ac596aa50fbdb3977392e969/HAPP/WHITELIST.JSON": {
-      "sha256": "f392b17b5fae818740658c95017414801f81c275a48c444bee8615e1020419b5",
+    "https://raw.githubusercontent.com/hydraponique/roscomvpn-routing/a6118d282c30ac1b9fcc03b04f51d1b951701341/HAPP/WHITELIST.JSON": {
+      "sha256": "4a1fdc29a6d291cbdc705f3f890d43e774c4213082c12d6c88b7d82590fafc5d",
       "bytes": 1088
     },
     "https://api.github.com/repos/hydraponique/roscomvpn-geosite/commits/202612050717": {
       "sha256": "0890f4ffe3260bffb0f6e3e11b39019c722813eb9ca8202fb9a6449d2d9151e9",
       "bytes": 4432
     },
-    "https://api.github.com/repos/hydraponique/roscomvpn-geoip/commits/202612081416": {
-      "sha256": "9d79e68fbd9041ffe5b69c69c3d189b9d6c8410d6d5fb64e2a29c426d91ff2a1",
-      "bytes": 23819
+    "https://api.github.com/repos/hydraponique/roscomvpn-geoip/commits/202612091629": {
+      "sha256": "fbe903855950533b6cc76c8c921e320de527ac980eed1c29053f35d5e848c25e",
+      "bytes": 35760
     },
     "https://raw.githubusercontent.com/hydraponique/roscomvpn-geosite/df5df531cbba67ffbec1dece5e701a988e4058b7/data/win-spy": {
       "sha256": "2d1782b3a1a86c92eb7fb74cf27e8763a4ecbbc4bf4a70c3c3c147aed9475adf",
@@ -326,15 +326,15 @@
       "sha256": "68bbfaaefe77158b1ce2d86de7f1856f4255f7e3417f5ad8992c5d41b08ef6d2",
       "bytes": 40
     },
-    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/4d1d59f78ff14d3e8d098e136fafb30a65ae8d44/release/text/private.txt": {
+    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/ca7e1f91d6903d20f1c6a8f55ec380728c51cc25/release/text/private.txt": {
       "sha256": "d261010db11ac9d63f22671f8aa8624cfe9f98d32fc0e8428dac61d0f37a7d0d",
       "bytes": 346
     },
-    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/4d1d59f78ff14d3e8d098e136fafb30a65ae8d44/release/text/direct.txt": {
-      "sha256": "bc188057918dc034b601fb5a0fc2648c70c28206f3f70a06b12edcb09eb942ed",
-      "bytes": 603171
+    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/ca7e1f91d6903d20f1c6a8f55ec380728c51cc25/release/text/direct.txt": {
+      "sha256": "516bbe71b9cc947fcabdfdeaa1f4f07b105319aeab5b512d748d94f38c51837e",
+      "bytes": 603826
     },
-    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/4d1d59f78ff14d3e8d098e136fafb30a65ae8d44/release/text/whitelist.txt": {
+    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/ca7e1f91d6903d20f1c6a8f55ec380728c51cc25/release/text/whitelist.txt": {
       "sha256": "5cf0b8862ad4f3318831dcf2e94076e221320ff47d77f1a12ebe661f613f70f6",
       "bytes": 115173
     },
@@ -351,8 +351,8 @@
       "bytes": 470393
     },
     "https://api.github.com/repos/misha-tgshv/shadowrocket-configuration-file/commits/main": {
-      "sha256": "4fc72ad3dde0372575305a832d4d8fe9231a1bc595d6cef2a03b8e86e262af2d",
-      "bytes": 41655
+      "sha256": "40cd5a5a760276a0ec0824d9f4464ecec0824ffa5fd10bb3edf87ba8a213cccf",
+      "bytes": 35464
     },
     "https://api.github.com/repos/blackmatrix7/ios_rule_script/commits/master": {
       "sha256": "c238b71d00e9ae59bcbbba8322753ffb61317d1f37c4dca7a83bc3dbe07a5294",
@@ -363,27 +363,27 @@
       "bytes": 773546
     },
     "https://api.github.com/repos/hydraponique/roscomvpn-geoip/commits/master": {
-      "sha256": "fbe903855950533b6cc76c8c921e320de527ac980eed1c29053f35d5e848c25e",
-      "bytes": 35760
+      "sha256": "75af786f1ba79be42f9fdaaf5359c5899d0e9716287182c4380787b623cc194e",
+      "bytes": 8234
     },
     "https://api.github.com/repos/hxehex/russia-mobile-internet-whitelist/commits/main": {
       "sha256": "7dcef4555439f839b43639f3adc7f60952c75945244a04c1c059e2bc7faaf716",
       "bytes": 7346
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/conf/sr_ru_basic.conf": {
-      "sha256": "310ee14a89ae558a747ecadd6605b89954eabde18082960c9587ffe83874c312",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/conf/sr_ru_basic.conf": {
+      "sha256": "4a70aa103e4f621778bacc254272d74881ef7d287450d425133dd3262050d151",
       "bytes": 14830
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/conf/sr_ru_geo.conf": {
-      "sha256": "317ec51bdeb12bd8f6ccb794beaf431248679e32d2a1fa6d2bfbda5c070c43e2",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/conf/sr_ru_geo.conf": {
+      "sha256": "083157ba978b7a8f3abcd80b52d49a83b3be5307a772d48fda1e1070d6bd6361",
       "bytes": 14405
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/conf/sr_ru_whitelist.conf": {
-      "sha256": "a3817f9663826b76e97e4ba1c43752161c78d9effc391afba534701ed02b9933",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/conf/sr_ru_whitelist.conf": {
+      "sha256": "0aeeb23c9ee0d7bb344ceffb57369d1e155e48e4c5fe080faf6ee6577c510bf1",
       "bytes": 13861
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/conf/sr_ru_extended.conf": {
-      "sha256": "060e39bd498bebc3f683b9b7c0b18dce41a07523f10023a3948273a6781eeb3e",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/conf/sr_ru_extended.conf": {
+      "sha256": "31377c5e47ce4f36bccb8adc90362cf9e310487df270d3a3d8488e64a8a5cdbc",
       "bytes": 13888
     },
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Shadowrocket/Telegram/Telegram.list": {
@@ -395,16 +395,16 @@
       "bytes": 8700990
     },
     "https://api.github.com/repos/toneywhitez/zkeen_rules/releases/latest": {
-      "sha256": "417a3ad3545b1fc5dc3476f50d55889255e1e008dfc3e4d79ee68617b2801c0a",
-      "bytes": 65961
+      "sha256": "a6935cab76656b189182a1d0bed10968a46341ca82945306bf7ceeebd9e131b0",
+      "bytes": 65965
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/rules/domains_community.list": {
-      "sha256": "96b19d3f98913bc56f37ec0130670a268ef9ad86baa2e2d1d59424a115c096c5",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/rules/domains_community.list": {
+      "sha256": "712bb96c6feade33b047fa39c93d4b7e10fff61ccef8e91c249da70c6931e446",
       "bytes": 3758
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/rules/domain_ips.list": {
-      "sha256": "1bae3bbf0f496244cb224bfcceaf9f12a4368348283c4f8764a987e445f4e036",
-      "bytes": 2948
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/rules/domain_ips.list": {
+      "sha256": "bd299dced3cc730c3903bfc8173d398805fdae91b94856c8473a22a04a6eaf29",
+      "bytes": 2875
     },
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/0b6897dc17e0c513d25449c935a9694818e32f0c/rule/Shadowrocket/Discord/Discord.list": {
       "sha256": "3d18c8fe716de06891ba3d6c34dba254cb65138a10f79e1a1a0628b5237ecb2c",
@@ -422,19 +422,19 @@
       "sha256": "48c32e161d0bf0ea6cb5b865849baf28621b9b2af2f140f8137b6cadf5b190cb",
       "bytes": 2371
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/rules/custom-proxy.list": {
-      "sha256": "4d1357befe10e3cd4bb80ec68037aae87c071c41ca04c28933cde2a4ecce52e4",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/rules/custom-proxy.list": {
+      "sha256": "b2b629527fd4d35c2176d7bce9792070e54148e26dd483604b93495136998436",
       "bytes": 379
     },
     "https://raw.githubusercontent.com/Loyalsoldier/geoip/f056ef9baa0cfd2709f941d1eeabb72a136ca9a3/text/ru.txt": {
       "sha256": "75888369cf028d7ce4c0b3f65f3174967f155c0552914873c4259658eae37bc1",
       "bytes": 451918
     },
-    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/39f9a10300e74bd56dacfdea38aa4d755377bd45/rules/domains_ipchecker.list": {
-      "sha256": "197541c87f08d4e56d13b08e7d5002eb0b5eef6162f7b322c9c0bda21c8c2ce5",
+    "https://raw.githubusercontent.com/misha-tgshv/shadowrocket-configuration-file/c0115b6925ef943146406d330eb6299050d83bcc/rules/domains_ipchecker.list": {
+      "sha256": "9081b685b40315e0bcba427ece216fe1f79f5ef386e9b0aaece2e4e9fb962f4b",
       "bytes": 366
     },
-    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/ca7e1f91d6903d20f1c6a8f55ec380728c51cc25/release/text/whitelist.txt": {
+    "https://raw.githubusercontent.com/hydraponique/roscomvpn-geoip/aeee05f8751c6972bd80980d715b631a5f608bb6/release/text/whitelist.txt": {
       "sha256": "5cf0b8862ad4f3318831dcf2e94076e221320ff47d77f1a12ebe661f613f70f6",
       "bytes": 115173
     },
